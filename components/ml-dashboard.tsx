@@ -118,9 +118,9 @@ export function MLDashboard() {
         throw new Error("Please enter valid numbers for all features");
       }
 
-      console.log("[v2] Sending prediction request to FastAPI backend...");
+      console.log("[v2] Sending prediction request to Next.js API...");
       
-      const response = await fetch("http://localhost:8001/predict", {
+      const response = await fetch("/api/predict", {
         method: "POST",
         headers: { 
           "Content-Type": "application/json",
